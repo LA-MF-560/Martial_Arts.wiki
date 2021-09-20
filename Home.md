@@ -10,3 +10,5 @@ Hope some virtualDevelopers (Teams) will get ahead.
 
 
 And also of the company we will produce a funny car (call it Xi_Dong) with smartAI-Assistants for Europeans in their language to assist them while travelling in China.
+
+By using CommunicationAssistant (Services) we will allow our costomers to travel tension-free and enjoy their trips through China even in the most dense and traffical areas in megacities. 
