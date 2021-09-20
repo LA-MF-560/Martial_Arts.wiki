@@ -7,3 +7,6 @@ It will have a 7-digit $-prize.
 
 
 Hope some virtualDevelopers (Teams) will get ahead.
+
+
+And also of the company we will produce a funny car (call it Xi_Dong) with smartAI-Assistants for Europeans in their language to assist them while travelling in China.
