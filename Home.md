@@ -3,6 +3,8 @@ Welcome to the Martial_Arts wiki!
 
 The idea is to develop a new supercar (call it Martial_Arts) for China or in China. It will be in 'China red color' with black tyres and black rims. At the back right (under the spoiler) side of the car will be a Chinese flag of metall mounted.
 
+**Better it would be an USA-EU-China co-production.**
+
 It will have a 7-digit $-prize.
 
 
